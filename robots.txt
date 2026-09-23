@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zbsaxch.cn/sitemap.xml

@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "394d5889d677b3278de25c29",
+  "owner": "jcpaept",
+  "repo": "page-5ea5ee208fafc928dcfca083",
+  "title": "PFvpn",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "5ea5ee208fafc928dcfca083",
+      "a": "PFvpn",
+      "b": "机场官网线路发布页",
+      "entity": "PFvpn",
+      "brand": "PFvpn",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "7ef7b1a588abc7ccb140247c0e2e03567769b8269aaa2c62e1486bc6a7646522",
+      "content": {
+        "primary_entity": "PFvpn",
+        "keyword1": "PFvpn",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_HERO_SUBTITLE": "PFvpn 海外加速器套餐指南",
+          "AI_HERO_INTRO": "PFvpn 提供多档海外加速套餐，覆盖基础版、旗舰版与团队版，分别对应每月 100GB、300GB、1000GB 流量与 3 台、5 台、20 台设备支持。按年付可享更优惠价格，适合不同规模的使用需求。",
+          "AI_VISUAL_TITLE": "PFvpn 多设备加速方案",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备数区分",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线与流媒体解锁",
+          "AI_HIGHLIGHT_3": "年付价格更优，适合长期使用",
+          "AI_DESCRIPTION": "，PFvpn 将套餐划分为基础版、旗舰版和团队版，基础版每月 100GB 流量、支持 3 台设备，旗舰版每月 300GB 流量、支持 5 台设备，团队版每月 1000GB 流量、支持 20 台设备。旗舰版额外提供 IPLC 专线游戏加速优化和全节点原生流媒体解锁，团队版则面向更高带宽与定制路由需求。选择时可按设备数量和月均流量估算，再决定月付或年付。",
+          "AI_FEATURES_TITLE": "PFvpn 套餐要点",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量与订阅周期三个角度对比 PFvpn 的套餐差异。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB 每月，按日常用量匹配合适档位。",
+          "AI_FEATURE_TITLE_2": "按设备数选档",
+          "AI_FEATURE_TEXT_2": "同时在线设备从 3 台到 20 台，个人、家庭或团队场景各有对应套餐。",
+          "AI_FEATURE_TITLE_3": "按周期付费",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850，长期使用更划算。",
+          "AI_CLIENTS_TITLE": "PFvpn 客户端选择",
+          "AI_CLIENTS_INTRO": "根据设备系统选择对应客户端，导入订阅后即可使用，具体兼容性可参考客户端文档。",
+          "AI_PLANS_TITLE": "PFvpn 套餐对比",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版适合流媒体与游戏，团队版适合多设备高流量场景，按需选择即可。",
+          "AI_GUIDE_TITLE": "PFvpn 使用步骤",
+          "AI_GUIDE_INTRO": "选定套餐后，按设备适配要求完成客户端配置，导入订阅即可开始使用。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_1": "根据设备数量和月流量需求，在基础版、旗舰版、团队版之间做出选择。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端版本，了解订阅导入所需的配置信息。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "依照对应客户端文档导入订阅链接，完成连接设置后即可使用。",
+          "AI_FAQ_TITLE": "PFvpn 常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "PFvpn 基础版和旗舰版有什么区别？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备，并增加 IPLC 专线游戏加速与全节点流媒体解锁，适合更高需求。",
+          "AI_FAQ_QUESTION_2": "PFvpn 一个账号可以几台设备同时使用？",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台设备同时在线，旗舰版支持 5 台，团队版支持 20 台。超出数量时需升级套餐或调整使用设备。",
+          "AI_FAQ_QUESTION_3": "PFvpn 年付和月付价格差多少？",
+          "AI_FAQ_ANSWER_3": "基础版月付 ¥15、年付 ¥150；旗舰版月付 ¥35、年付 ¥350；团队版月付 ¥85、年付 ¥850。年付相当于按十个月左右的价格使用全年。",
+          "AI_FAQ_QUESTION_4": "PFvpn 订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_4": "在对应客户端中选择订阅导入，粘贴分配到的订阅链接并保存，客户端会自动同步节点信息，具体步骤以客户端文档为准。",
+          "AI_FAQ_QUESTION_5": "PFvpn 团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版提供每月 1000GB 流量、20 台设备支持、VIP 专属高带宽节点与定制路由，适合小型团队或设备数量较多的用户。",
+          "AI_CLOSING_TITLE": "选对 PFvpn 套餐",
+          "AI_CLOSING_TEXT": "按设备数量和流量需求挑选套餐，再依客户端文档完成订阅配置即可开始使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "zbsaxch.cn",
+    "host": "zbsaxch.cn"
+  },
+  "file_hashes": {
+    "index.html": "7f8e39ec7335788abdcdfe3130066758200459ff68f3d657ce043e8168da51ee",
+    "sitemap.xml": "4d7220e7dd321b1fcf129790fdcdc5adc34be4cb97b20b5d85ee55a946ecd577",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "9386082f63cbd2766874e49802dd80aaad5c5899e1db87fceeef3b23ce2d49dd",
+    "robots.txt": "76794bfa18379c0a6ef7543f91d9fd7de09db3537cc98b0974704c5844542dbe",
+    "50dffa3710deae3720faf313305bb6c5.txt": "871a958fa78231dbf1e191794bd6ad4b757dc19560976892b00260a8882f5b9b"
+  },
+  "revision": "08f6caa2b98556600ff98c70a41d7c9c3529622adebf0ca4e2bf5882c629f4e9"
+}
